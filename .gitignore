@@ -1,0 +1,8 @@
+bin/
+obj/
+out/
+include/*.bat
+sqlite-gui.depend
+sqlite-gui.layout
+*.txt
+*.bat
